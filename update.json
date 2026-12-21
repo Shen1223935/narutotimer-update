@@ -1,0 +1,25 @@
+{
+  "versionCode": 1128,
+  "versionName": "11.28",
+  "title": "神之眼V4 v11.28",
+  "size": 140496858,
+  "sha256": "55b5945aa0d93903523e0a01e21e14643b418adfa18903bd226d506200d73878",
+  "notes": [
+    "Gitee / GitHub 更新源严格按用户选择，不再静默切换",
+    "下载后的安装包保留在本地，取消安装后可再次直接安装，无需重复下载",
+    "检查更新时若本地已有最新安装包，直接提示安装",
+    "安装完成并确认为最新版本后，自动清理本地安装包"
+  ],
+  "parts": [
+    {
+      "url": "https://github.com/Shen1223935/narutotimer-update/releases/download/v11.28/natutotimer-v11.28.apk.part1",
+      "size": 73400320,
+      "sha256": "795ec3c22cae0ffa046dd6f9095b8bebbcdcbe6d4ef594e9b83fb2395322b44f"
+    },
+    {
+      "url": "https://github.com/Shen1223935/narutotimer-update/releases/download/v11.28/natutotimer-v11.28.apk.part2",
+      "size": 67096538,
+      "sha256": "9defcf22c0bc6db8589d75c10500e5d77a5d4c2474e522eefbb8ba2e612ebca7"
+    }
+  ]
+}
