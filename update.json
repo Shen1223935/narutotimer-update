@@ -1,32 +1,29 @@
 {
-  "versionCode": 1308,
-  "versionName": "13.04",
-  "title": "神之眼Max v13.04",
-  "size": 165716592,
-  "sha256": "0c3af7f839eb239d40a57a642542e77e64d689bf87b7f2edff2445a3bc003e8e",
+  "versionCode": 1309,
+  "versionName": "13.05",
+  "title": "神之眼Max v13.05",
+  "size": 165716591,
+  "sha256": "c8797bcd77613a1cbf8fbafc0b6aa402ea03eacc1ef375ec5c86d04847cc05f0",
   "notes": [
-    "修复语音识别不灵敏、说话后要等很久才触发的问题",
-    "修复开启副计时窗或进入实战后语音识别变差的问题",
-    "修复没说话时状态反复在“识别中”和“正在听”之间切换的问题",
-    "修复名字、通灵和密卷技能冷却时间保存失败的问题",
-    "修复副计时窗敌方忍者识别偏慢的问题",
-    "修复部分手机安装失败的问题"
+    "修复自定义指令语音重录与实战语音识别不一致、重录后触发不灵的问题",
+    "修复以“呢”结尾的触发词被误判成疑问句而无法触发的问题",
+    "提升自定义指令语音重录的识别准确度"
   ],
   "parts": [
     {
-      "url": "https://github.com/Shen1223935/narutotimer-update/releases/download/v13.04/narutotimer-v13.04.apk.part1",
+      "url": "https://github.com/Shen1223935/narutotimer-update/releases/download/v13.05/natutotimer-v13.05.apk.part1",
       "size": 73400320,
-      "sha256": "0675db7535a7bc6849911b89f3447f1aad78d46347f43d06e266a394e2fd0ee2"
+      "sha256": "a6bce9db579f53812bc0fa28462fdc3cb8cabd38fc8dd8ca5000123ac04bfa97"
     },
     {
-      "url": "https://github.com/Shen1223935/narutotimer-update/releases/download/v13.04/narutotimer-v13.04.apk.part2",
+      "url": "https://github.com/Shen1223935/narutotimer-update/releases/download/v13.05/natutotimer-v13.05.apk.part2",
       "size": 73400320,
       "sha256": "e00d55b212b60a81ccebdc5759d1f287ecdd312b12d84404c44ed60ccc38d148"
     },
     {
-      "url": "https://github.com/Shen1223935/narutotimer-update/releases/download/v13.04/narutotimer-v13.04.apk.part3",
-      "size": 18915952,
-      "sha256": "22696677929f30c262ed544e9f36a37bdeb94eddcf64374f45931869967db7e9"
+      "url": "https://github.com/Shen1223935/narutotimer-update/releases/download/v13.05/natutotimer-v13.05.apk.part3",
+      "size": 18915951,
+      "sha256": "784c60cbb9643abea39ef2db8673b58f3ee883fcd3471802050cb5e47feff28b"
     }
   ]
 }
